@@ -1,0 +1,12 @@
+import * as C from '../src/career.js';
+import {GYMS} from '../src/data.js';
+C.newCareer({name:'T',nick:'T',country:'GER',wc:4,style:'allround',start:'pro',look:{skin:2},points:{}});
+const S=C.S;
+console.log('start', C.weightInfo().txt, 'pow',S.boxer.stats.pow.toFixed(0),'spd',S.boxer.stats.spd.toFixed(0));
+console.log('down?',C.canChangeClass(-1)); console.log(C.changeClass(-1));
+console.log('now', C.weightInfo().txt, C.weightInfo().sub, 'pow',S.boxer.stats.pow.toFixed(0),'spd',S.boxer.stats.spd.toFixed(0),'pool top',S.pool[0].name, 'offers',S.offers.length);
+console.log('again?',C.canChangeClass(1));
+C.acceptOffer(S.offers[0].id); console.log('forecast hold', JSON.stringify(C.weightForecast())); C.setDiet('cut'); console.log('forecast cut', JSON.stringify(C.weightForecast()));
+console.log('gyms:', GYMS.map(g=>g.id+':'+(C.canJoinGym(g)||'ok')).join(' '));
+S.fame=25; S.money=5000; console.log(C.joinGym('nordstern')); console.log(C.weeklyCosts().map(([n,v])=>n+' '+v.toFixed(0)).join(' | '));
+console.log(C.doTraining('kraft')[0]);

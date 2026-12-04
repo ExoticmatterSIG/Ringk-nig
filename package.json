@@ -1,0 +1,15 @@
+{
+  "name": "ringkoenig",
+  "version": "1.0.0",
+  "description": "Ringkönig – Box-Karriere: Box-Karrieresimulator im Browser (Three.js, Pixel-Sprites)",
+  "scripts": {
+    "build": "python3 build.py"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "peerjs": "^1.5.5",
+    "three": "^0.170.0"
+  },
+  "private": true
+}
